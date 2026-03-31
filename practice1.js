@@ -1,0 +1,5 @@
+console.log("Im Edwin")
+console.log("Im 21 yrs old")
+console.log("Kenya is my country")
+console.log("My favourite food is Chapo")
+console.log("learning java script needs practice")
